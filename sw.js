@@ -1,5 +1,5 @@
 /* Page shell only. Audio, video, and book files are never cached. */
-var CACHE = "neelam-shell-v26";
+var CACHE = "neelam-shell-v27";
 var PRECACHE = [
   "/",
   "/index.html",
@@ -85,6 +85,8 @@ var PRECACHE = [
   "/books/manitha-udalin-amaippu-2/index.html",
   "/books/manitha-udalin-amaippu-3/",
   "/books/manitha-udalin-amaippu-3/index.html",
+  "/books/manitha-udalin-amaippu-4/",
+  "/books/manitha-udalin-amaippu-4/index.html",
 ];
 
 self.addEventListener("install", function (event) {
