@@ -56,7 +56,7 @@
         document.addEventListener("copy", function (e) { e.preventDefault(); });
       }
       /* Part 3 has no audio or video. Hide those reader controls before paint. */
-      if (/[?&]b=(urimai-namathu-3|manitha-udalin-amaippu-3)(&|$)/.test(q)) {
+      if (/[?&]b=(urimai-namathu-3|manitha-udalin-amaippu-3|manitha-udalin-amaippu-4)(&|$)/.test(q)) {
         document.addEventListener("DOMContentLoaded", function () {
           var listen = document.getElementById("reader-listen");
           var watch = document.getElementById("reader-watch");
