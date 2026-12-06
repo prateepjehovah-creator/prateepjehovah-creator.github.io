@@ -683,7 +683,7 @@
     var watch = document.getElementById("reader-watch");
     var listenBtn = document.getElementById("reader-listen");
     /* Part 3 is online reading only. Do not offer listen or watch controls. */
-    var readOnlyOnline = slug === "urimai-namathu-3" || slug === "manitha-udalin-amaippu-3" || slug === "manitha-udalin-amaippu-4";
+    var readOnlyOnline = slug === "urimai-namathu-3" || slug === "manitha-udalin-amaippu-3" || slug === "manitha-udalin-amaippu-4" || slug === "manitha-udalin-amaippu-5";
     if (watch) {
       if (readOnlyOnline) watch.hidden = true;
       else watch.href = "/books/" + slug + "/#watch";
