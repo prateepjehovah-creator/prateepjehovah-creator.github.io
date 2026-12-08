@@ -1,10 +1,11 @@
 /* Page shell only. Audio, video, and book files are never cached. */
-var CACHE = "neelam-shell-v29";
+var CACHE = "neelam-shell-v30";
 var PRECACHE = [
   "/",
   "/index.html",
   "/about/",
   "/assets/about/about-note.css",
+  "/assets/portrait/portrait.webp",
   "/about/index.html",
   "/contact/",
   "/contact/index.html",

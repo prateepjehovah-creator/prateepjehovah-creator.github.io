@@ -1771,3 +1771,38 @@ html[data-reader="dark"] {
 .byline-top { margin: 0.6rem auto 0.4rem; color: var(--sea); line-height: 1.6; }
 .byline-foot { margin: 0.3rem auto 0; color: var(--ink-soft); }
 .hero .name-stack .ta-name { overflow-wrap: anywhere; }
+
+/* Homepage hero portrait (added 2026-12-08) */
+.hero-portrait {
+  margin: 0 auto 1.4rem;
+  width: min(64vw, 240px);
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 630 / 896;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 3px solid #fffdf8;
+  outline: 1px solid rgba(160, 120, 60, 0.55);
+  box-shadow: 0 10px 28px rgba(18, 34, 74, 0.22);
+}
+@media (min-width: 860px) {
+  .hero-wrap {
+    width: min(100% - 3rem, 66rem);
+  }
+  .hero-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 330px) minmax(0, 1fr);
+    gap: 3rem;
+    align-items: center;
+  }
+  .hero-portrait {
+    width: 100%;
+    margin: 0;
+  }
+  .hero-portrait img {
+    border-radius: 22px;
+  }
+}
