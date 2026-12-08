@@ -6,6 +6,21 @@
   },
   "books": [
     {
+      "slug": "kannum-kaanaatha-kari",
+      "kind": "public_domain",
+      "titleTa": "கண்ணும் காணாத கரி — கன்பூசியஸும் யென் ஹுயும்: சோற்றுப் பானையின் பாடம்",
+      "titleEn": "Kannum Kaanaatha Kari — Confucius and Yan Hui: The Lesson of the Rice Pot",
+      "year": "c. 239 BCE (Chinese)",
+      "originalAuthor": "《吕氏春秋·任數》 (Lüshi Chunqiu, Renshu), c. 239 BCE",
+      "translator": "நீலம் பி.ஜே.பிரதீப் ஜேசுதாஸ்",
+      "descTa": "பழஞ்சீன நூல் 《吕氏春秋·任數》 இலிருந்து நேரடித் தமிழ் மொழியாக்கம்: சோற்றுப் பானையில் கை நுழைத்த சீடன்மீது கன்பூசியஸுக்கு எழுந்த ஐயமும், கரியின் உண்மையும் — «ஒருவரை அறிதல் எளிதன்று» என்னும் பாடம், ஓவியங்களுடனும் திருக்குறள் ஒளியுடனும். 15 பக்கச் சிறுநூல்.",
+      "descEn": "A direct Tamil translation from the ancient Chinese 《吕氏春秋·任數》 (Lüshi Chunqiu, chapter Renshu, c. 239 BCE): the suspicion Confucius formed against his disciple Yan Hui, seen reaching into the rice pot, and the truth of the soot — the lesson that “knowing a person is truly not easy”, with illustrations and Tirukkural comparisons. A 15-page booklet.",
+      "cover": "/books/kannum-kaanaatha-kari/cover.jpg",
+      "page": "/books/kannum-kaanaatha-kari/",
+      "watch": false,
+      "watchEn": false
+    },
+    {
       "slug": "pathiyum-muzhumaiyum",
       "kind": "own_work",
       "titleTa": "பாதியும் முழுமையும்",
